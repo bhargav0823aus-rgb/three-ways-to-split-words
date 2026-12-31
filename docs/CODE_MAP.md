@@ -1,4 +1,4 @@
-# Code map: Three Ways to Split Words
+# Code map: Tokenisation Using BPE, WordPiece and Unigram
 
 Every file, class, method and function in this project: what it does, and why it is there.
 

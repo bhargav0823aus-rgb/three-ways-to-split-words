@@ -1,4 +1,4 @@
-# Three Ways to Split Words
+# Tokenisation Using BPE, WordPiece and Unigram
 
 Language models do not read words. They read *pieces* of words. That way, a word they have never met, such as *tokenization*, can still be built from parts they know, such as *to*, *ken* and *ization*.
 
@@ -161,7 +161,7 @@ The original paper says to pick the pair that makes the whole training text most
 
 **Pieces are not meanings.** *Unhappiness* becomes *un*, *h*, *app*, *iness*. The method found the letters *app*, not the word *happy*.
 
-**A letter it has never seen becomes `[?]`.** This affects 3 in every 10,000 test words. Real tokenisers avoid it by working with bytes, as I do in [building-a-transformer-by-hand](https://github.com/bhargav0823aus-rgb/building-a-transformer-by-hand).
+**A letter it has never seen becomes `[?]`.** This affects 3 in every 10,000 test words. Real tokenisers avoid it by working with bytes, as I do in [transformer-from-scratch](https://github.com/bhargav0823aus-rgb/transformer-from-scratch).
 
 ## Code map
 

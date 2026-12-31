@@ -1,5 +1,5 @@
 [project]
-name = "three-ways-to-split-words"
+name = "tokenisation-using-bpe-wordpiece-and-unigram"
 version = "0.1.0"
 description = "BPE, WordPiece and Unigram tokenisers written from scratch"
 requires-python = ">=3.10"
