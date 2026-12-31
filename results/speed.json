@@ -1,0 +1,8 @@
+{
+  "vocabulary": 1000,
+  "words_per_second": {
+    "BPE": 42553,
+    "WordPiece": 158512,
+    "Unigram": 61944
+  }
+}

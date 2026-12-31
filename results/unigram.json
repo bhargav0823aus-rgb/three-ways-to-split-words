@@ -1,0 +1,207 @@
+{
+  "train_words": 31604,
+  "test_words": 195798,
+  "sizes": {
+    "1000": {
+      "train_seconds": 17.6,
+      "vocab": 1000,
+      "pieces_per_word": 2.241,
+      "kept_whole": 0.528,
+      "unknown_words": 0.00028,
+      "pieces_per_new_word": 4.78,
+      "words_per_second": 46858,
+      "examples": {
+        "the": [
+          "_the"
+        ],
+        "playing": [
+          "_play",
+          "ing"
+        ],
+        "unhappiness": [
+          "_un",
+          "h",
+          "ap",
+          "p",
+          "ine",
+          "s",
+          "s"
+        ],
+        "tokenization": [
+          "_to",
+          "k",
+          "en",
+          "i",
+          "z",
+          "ation"
+        ],
+        "Shakespeare": [
+          "_Sh",
+          "ak",
+          "es",
+          "p",
+          "e",
+          "ar",
+          "e"
+        ],
+        "antidisestablishmentarianism": [
+          "_an",
+          "t",
+          "id",
+          "is",
+          "est",
+          "a",
+          "b",
+          "l",
+          "ish",
+          "ment",
+          "ar",
+          "ian",
+          "is",
+          "m"
+        ]
+      }
+    },
+    "2000": {
+      "train_seconds": 12.0,
+      "vocab": 2000,
+      "pieces_per_word": 1.873,
+      "kept_whole": 0.619,
+      "unknown_words": 0.00028,
+      "pieces_per_new_word": 4.36,
+      "words_per_second": 46367,
+      "examples": {
+        "the": [
+          "_the"
+        ],
+        "playing": [
+          "_play",
+          "ing"
+        ],
+        "unhappiness": [
+          "_un",
+          "h",
+          "app",
+          "ine",
+          "s",
+          "s"
+        ],
+        "tokenization": [
+          "_to",
+          "k",
+          "en",
+          "i",
+          "z",
+          "ation"
+        ],
+        "Shakespeare": [
+          "_Sh",
+          "ake",
+          "s",
+          "pe",
+          "ar",
+          "e"
+        ],
+        "antidisestablishmentarianism": [
+          "_anti",
+          "d",
+          "is",
+          "est",
+          "a",
+          "b",
+          "l",
+          "ish",
+          "ment",
+          "ar",
+          "ian",
+          "ism"
+        ]
+      }
+    },
+    "4000": {
+      "train_seconds": 9.3,
+      "vocab": 4000,
+      "pieces_per_word": 1.574,
+      "kept_whole": 0.705,
+      "unknown_words": 0.00028,
+      "pieces_per_new_word": 3.8,
+      "words_per_second": 47184,
+      "examples": {
+        "the": [
+          "_the"
+        ],
+        "playing": [
+          "_playing"
+        ],
+        "unhappiness": [
+          "_un",
+          "h",
+          "app",
+          "ine",
+          "s",
+          "s"
+        ],
+        "tokenization": [
+          "_to",
+          "k",
+          "en",
+          "ization"
+        ],
+        "Shakespeare": [
+          "_Shakespeare"
+        ],
+        "antidisestablishmentarianism": [
+          "_anti",
+          "d",
+          "ise",
+          "s",
+          "ta",
+          "b",
+          "l",
+          "ish",
+          "ment",
+          "arian",
+          "ism"
+        ]
+      }
+    },
+    "8000": {
+      "train_seconds": 6.2,
+      "vocab": 7984,
+      "pieces_per_word": 1.41,
+      "kept_whole": 0.74,
+      "unknown_words": 0.00028,
+      "pieces_per_new_word": 3.2,
+      "words_per_second": 45539,
+      "examples": {
+        "the": [
+          "_the"
+        ],
+        "playing": [
+          "_playing"
+        ],
+        "unhappiness": [
+          "_un",
+          "happ",
+          "iness"
+        ],
+        "tokenization": [
+          "_to",
+          "ken",
+          "ization"
+        ],
+        "Shakespeare": [
+          "_Shakespeare"
+        ],
+        "antidisestablishmentarianism": [
+          "_anti",
+          "d",
+          "ise",
+          "stablishment",
+          "arian",
+          "ism"
+        ]
+      }
+    }
+  }
+}
