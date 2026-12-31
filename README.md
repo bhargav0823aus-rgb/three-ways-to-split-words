@@ -91,6 +91,12 @@ The original paper says to pick the pair that makes the whole training text most
 
 **A letter it has never seen becomes `[?]`.** This affects 3 in every 10,000 test words. Real tokenisers avoid it by working with bytes, as I do in [building-a-transformer-by-hand](https://github.com/bhargav0823aus-rgb/building-a-transformer-by-hand).
 
+## Code map
+
+![Every file and function](docs/code-map.png)
+
+Each box is a file. Orange boxes are the ones you run, and arrows show which file uses which. **[Read the full guide](docs/CODE_MAP.md)** for what each of the 28 functions, classes and methods does, why it is there, and what uses it.
+
 ## Run it
 
 ```bash
