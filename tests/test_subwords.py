@@ -33,9 +33,12 @@ def test_bpe_joins_the_most_common_pair_first():
 
 
 def test_wordpiece_prefers_pairs_that_are_rarely_apart():
-    # "q" is always followed by "u". "a" and "b" meet more often, but also appear with other letters.
-    merges = WordPiece().train({"qu": 5, "ab": 8, "ac": 40, "db": 40}, 100).merges
-    assert merges.index(("q", "##u")) < merges.index(("a", "##b"))
+    # "a" and "b" meet more often than "q" and "u", but mostly appear with other letters.
+    pairs, single = {("q", "##u"): 5, ("a", "##b"): 8}, {"q": 5, "##u": 5, "a": 48, "##b": 48}
+    tok = WordPiece()
+    tok.total = 106
+    assert tok.score(("q", "##u"), pairs, single) > 0 > tok.score(("a", "##b"), pairs, single)
+    assert BPE().score(("q", "##u"), pairs, single) < BPE().score(("a", "##b"), pairs, single)
 
 
 def test_the_ratio_formula_joins_rare_pairs_first():
